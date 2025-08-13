@@ -1,0 +1,602 @@
+[
+  {
+    "id": "559292316852@s.whatsapp.net",
+    "name": " Anderson Boliviano"
+  },
+  {
+    "id": "559291323262@s.whatsapp.net",
+    "name": "Allana Gordinha"
+  },
+  {
+    "id": "559291493636@s.whatsapp.net",
+    "name": "iago Guiglis"
+  },
+  {
+    "id": "559293153780@s.whatsapp.net",
+    "name": "Thiago Abreu"
+  },
+  {
+    "id": "559293503642@s.whatsapp.net",
+    "name": "Emerson M"
+  },
+  {
+    "id": "559292879119@s.whatsapp.net",
+    "name": "Gabriel Compras"
+  },
+  {
+    "id": "554491144576@s.whatsapp.net",
+    "name": "Khalifa"
+  },
+  {
+    "id": "559291493972@s.whatsapp.net",
+    "name": "Johnatam"
+  },
+  {
+    "id": "559293436914@s.whatsapp.net",
+    "name": "Konan"
+  },
+  {
+    "id": "559293264891@s.whatsapp.net",
+    "name": "Billl"
+  },
+  {
+    "id": "559292424141@s.whatsapp.net",
+    "name": "Cristiano Miranda/ Central"
+  },
+  {
+    "id": "559282608207@s.whatsapp.net",
+    "name": "Tio Sivaldo"
+  },
+  {
+    "id": "559292193016@s.whatsapp.net",
+    "name": "silvadennys787 Mecanico"
+  },
+  {
+    "id": "5522999239226@s.whatsapp.net",
+    "name": "Ilidio"
+  },
+  {
+    "id": "559291301619@s.whatsapp.net",
+    "name": "Vitor"
+  },
+  {
+    "id": "559285023772@s.whatsapp.net",
+    "name": "CJ/ Luiz"
+  },
+  {
+    "id": "559281909917@s.whatsapp.net",
+    "name": "Chicão/jao"
+  },
+  {
+    "id": "559180236716@s.whatsapp.net",
+    "name": "Leandro/programador Paraense"
+  },
+  {
+    "id": "559292465770@s.whatsapp.net",
+    "name": "Matheus/ Nabuco"
+  },
+  {
+    "id": "559285822219@s.whatsapp.net",
+    "name": "Lanche "
+  },
+  {
+    "id": "559284435143@s.whatsapp.net",
+    "name": "Yan Lucas"
+  },
+  {
+    "id": "559292011166@s.whatsapp.net",
+    "name": "Wilson"
+  },
+  {
+    "id": "559292027583@s.whatsapp.net",
+    "name": "Kevelim ❤️👑"
+  },
+  {
+    "id": "559284165514@s.whatsapp.net",
+    "name": "Rebeca Monteiro"
+  },
+  {
+    "id": "559294304238@s.whatsapp.net",
+    "name": "Dona Adriane "
+  },
+  {
+    "id": "559293266279@s.whatsapp.net",
+    "name": "João Carlos Dias 🎧DJ JC😊"
+  },
+  {
+    "id": "559294095337@s.whatsapp.net",
+    "name": "leandro"
+  },
+  {
+    "id": "559284880384@s.whatsapp.net",
+    "name": "Vitor Luciooo Luphy"
+  },
+  {
+    "id": "559293558211@s.whatsapp.net",
+    "name": "Michele/cro Lima"
+  },
+  {
+    "id": "559292286816@s.whatsapp.net",
+    "name": "Tamandaré Jr/ Kenga"
+  },
+  {
+    "id": "559292459621@s.whatsapp.net",
+    "name": "Alexandre Coelho/tecnico Infra"
+  },
+  {
+    "id": "559291341165@s.whatsapp.net",
+    "name": "Tio Aldisio Freire"
+  },
+  {
+    "id": "559295379057@s.whatsapp.net",
+    "name": "G T M Telecom"
+  },
+  {
+    "id": "559291267635@s.whatsapp.net",
+    "name": "Doutora Mae Do Zero"
+  },
+  {
+    "id": "559291669036@s.whatsapp.net",
+    "name": "Fabricio"
+  },
+  {
+    "id": "559291447135@s.whatsapp.net",
+    "name": "Acs Impressoras "
+  },
+  {
+    "id": "559288522693@s.whatsapp.net",
+    "name": "Jholsafa/s2bti"
+  },
+  {
+    "id": "559282138900@s.whatsapp.net",
+    "name": "Thiago Nascimento/surinha"
+  },
+  {
+    "id": "559292907314@s.whatsapp.net",
+    "name": "Jeo/Terra"
+  },
+  {
+    "id": "559299941373@s.whatsapp.net",
+    "name": "Biatriz Sup Midea"
+  },
+  {
+    "id": "558189669591@s.whatsapp.net",
+    "name": "Wesley/l2 Andrade"
+  },
+  {
+    "id": "559281482385@s.whatsapp.net",
+    "name": "Thiago Rolin"
+  },
+  {
+    "id": "15195897260@s.whatsapp.net",
+    "name": "Pedro Martine"
+  },
+  {
+    "id": "559295091101@s.whatsapp.net",
+    "name": "Debora"
+  },
+  {
+    "id": "554898411943@s.whatsapp.net",
+    "name": "Ronaldo/shaka"
+  },
+  {
+    "id": "559288362227@s.whatsapp.net",
+    "name": "Andrey Silva/datascient"
+  },
+  {
+    "id": "559281935699@s.whatsapp.net",
+    "name": "Wanderson/trabalho Ferreira"
+  },
+  {
+    "id": "559286320076@s.whatsapp.net",
+    "name": "Carlos Henrique"
+  },
+  {
+    "id": "559285969495@s.whatsapp.net",
+    "name": "Portaria Viver Tarumã"
+  },
+  {
+    "id": "559284154752@s.whatsapp.net",
+    "name": "Frank Jr"
+  },
+  {
+    "id": "559291778418@s.whatsapp.net",
+    "name": "Carlos Jose Filho Cadinho"
+  },
+  {
+    "id": "559288329960@s.whatsapp.net",
+    "name": "Bob"
+  },
+  {
+    "id": "559293550212@s.whatsapp.net",
+    "name": "Pratinha"
+  },
+  {
+    "id": "559281072681@s.whatsapp.net",
+    "name": "Heitor😎ruim"
+  },
+  {
+    "id": "559292832372@s.whatsapp.net",
+    "name": "VIDAL ENGENHARIA EIRELI"
+  },
+  {
+    "id": "559294653128@s.whatsapp.net",
+    "name": "Ary Casa"
+  },
+  {
+    "id": "559291772432@s.whatsapp.net",
+    "name": "Tia Rosa "
+  },
+  {
+    "id": "559284175136@s.whatsapp.net",
+    "name": "Ari Casa"
+  },
+  {
+    "id": "559285833510@s.whatsapp.net",
+    "name": "Faivel"
+  },
+  {
+    "id": "559281130588@s.whatsapp.net",
+    "name": "Aguinaldo Padrinho"
+  },
+  {
+    "id": "559285299498@s.whatsapp.net",
+    "name": "Felipe Muaythay"
+  },
+  {
+    "id": "559291279003@s.whatsapp.net",
+    "name": "Vandricio"
+  },
+  {
+    "id": "559285822216@s.whatsapp.net",
+    "name": "🙏lanche"
+  },
+  {
+    "id": "559284866506@s.whatsapp.net",
+    "name": "Antonio"
+  },
+  {
+    "id": "559291187175@s.whatsapp.net",
+    "name": "Filipe Nascimento"
+  },
+  {
+    "id": "559293559191@s.whatsapp.net",
+    "name": "Adler Nenem"
+  },
+  {
+    "id": "559293127867@s.whatsapp.net",
+    "name": "Thiago Paulino Web Designer"
+  },
+  {
+    "id": "559282420757@s.whatsapp.net",
+    "name": "Daniel Cunha-adv"
+  },
+  {
+    "id": "559294160720@s.whatsapp.net",
+    "name": "Eloane Coelho ✨"
+  },
+  {
+    "id": "559281997797@s.whatsapp.net",
+    "name": "Cicero Eletricista"
+  },
+  {
+    "id": "559591661671@s.whatsapp.net",
+    "name": "johantovar0803"
+  },
+  {
+    "id": "559285983994@s.whatsapp.net",
+    "name": "BK Brendo Klisman"
+  },
+  {
+    "id": "559282633756@s.whatsapp.net",
+    "name": "Fabiano Dota/domino"
+  },
+  {
+    "id": "559291362011@s.whatsapp.net",
+    "name": "Homero Zany"
+  },
+  {
+    "id": "559281597678@s.whatsapp.net",
+    "name": "Leonardo Dias"
+  },
+  {
+    "id": "559282828174@s.whatsapp.net",
+    "name": "Luquinhas"
+  },
+  {
+    "id": "559291323810@s.whatsapp.net",
+    "name": "Elias Ramires Júnior"
+  },
+  {
+    "id": "559294201379@s.whatsapp.net",
+    "name": "Alex Melo"
+  },
+  {
+    "id": "559288395638@s.whatsapp.net",
+    "name": "Lanche Da Tata"
+  },
+  {
+    "id": "559282027148@s.whatsapp.net",
+    "name": "Mario BERGMANN"
+  },
+  {
+    "id": "559282655638@s.whatsapp.net",
+    "name": "Du/ Beat"
+  },
+  {
+    "id": "559291743036@s.whatsapp.net",
+    "name": "Vinicios/proxxy"
+  },
+  {
+    "id": "559291718767@s.whatsapp.net",
+    "name": "Rubim Tio"
+  },
+  {
+    "id": "559288250875@s.whatsapp.net",
+    "name": "Paulo Sup Midea"
+  },
+  {
+    "id": "559293147750@s.whatsapp.net",
+    "name": "Natasha Marques Nutricionista Liteon"
+  },
+  {
+    "id": "559292377838@s.whatsapp.net",
+    "name": "Pivo"
+  },
+  {
+    "id": "559292174422@s.whatsapp.net",
+    "name": "Ynderson Design"
+  },
+  {
+    "id": "559293326998@s.whatsapp.net",
+    "name": "Sandro CrOam Bezerra"
+  },
+  {
+    "id": "559299662912@s.whatsapp.net",
+    "name": "Fabiola Engenharia"
+  },
+  {
+    "id": "559293462850@s.whatsapp.net",
+    "name": "Leticia Goes / Marketing"
+  },
+  {
+    "id": "559293930134@s.whatsapp.net",
+    "name": "Thata"
+  },
+  {
+    "id": "559299821691@s.whatsapp.net",
+    "name": "Neilo Silva"
+  },
+  {
+    "id": "559294812548@s.whatsapp.net",
+    "name": "Alex"
+  },
+  {
+    "id": "559293530414@s.whatsapp.net",
+    "name": "Ocenildo~aracu"
+  },
+  {
+    "id": "559291395439@s.whatsapp.net",
+    "name": "Doriete Comadre"
+  },
+  {
+    "id": "559281211364@s.whatsapp.net",
+    "name": "Luiz Oliveira Seader"
+  },
+  {
+    "id": "556684533146@s.whatsapp.net",
+    "name": "🇧🇷Fulgencio"
+  },
+  {
+    "id": "559281340989@s.whatsapp.net",
+    "name": "David Caminha"
+  },
+  {
+    "id": "559291163430@s.whatsapp.net",
+    "name": "Carlos Aguiar"
+  },
+  {
+    "id": "559294437040@s.whatsapp.net",
+    "name": "Mãe"
+  },
+  {
+    "id": "559391810434@s.whatsapp.net",
+    "name": "Frei Ulysses"
+  },
+  {
+    "id": "559284775237@s.whatsapp.net",
+    "name": "Supervisor Aluizo de Logística"
+  },
+  {
+    "id": "559291709467@s.whatsapp.net",
+    "name": "Pastel"
+  },
+  {
+    "id": "559293949816@s.whatsapp.net",
+    "name": "Vet Helio/cacique Di Araujo"
+  },
+  {
+    "id": "559291575791@s.whatsapp.net",
+    "name": "Erick Coelho Facul"
+  },
+  {
+    "id": "559285002181@s.whatsapp.net",
+    "name": "Fabio Oliveira"
+  },
+  {
+    "id": "559284532849@s.whatsapp.net",
+    "name": "Paulo Alaska"
+  },
+  {
+    "id": "559291749725@s.whatsapp.net",
+    "name": "Leo Bentes"
+  },
+  {
+    "id": "559281938899@s.whatsapp.net",
+    "name": "Paulo Santangelo"
+  },
+  {
+    "id": "5521965160951@s.whatsapp.net",
+    "name": "Allef/l2 Basilio"
+  },
+  {
+    "id": "559299822282@s.whatsapp.net",
+    "name": "Benjamim Bechimol"
+  },
+  {
+    "id": "559282528382@s.whatsapp.net",
+    "name": "Lucas Rivera"
+  },
+  {
+    "id": "559291600940@s.whatsapp.net",
+    "name": "Brito/sindiplast"
+  },
+  {
+    "id": "5511983992924@s.whatsapp.net",
+    "name": "Ananda Rodrigues Rabelo/suportr"
+  },
+  {
+    "id": "559292271108@s.whatsapp.net",
+    "name": "Tio GAto"
+  },
+  {
+    "id": "559284908353@s.whatsapp.net",
+    "name": "Flay"
+  },
+  {
+    "id": "559288512900@s.whatsapp.net",
+    "name": "Tay/honda Gestora"
+  },
+  {
+    "id": "559281101087@s.whatsapp.net",
+    "name": "Dona Nildes Reis"
+  },
+  {
+    "id": "559294301990@s.whatsapp.net",
+    "name": "Mikael Motta/ Dota2"
+  },
+  {
+    "id": "559291718429@s.whatsapp.net",
+    "name": "Uilamon "
+  },
+  {
+    "id": "554291111014@s.whatsapp.net",
+    "name": "Gabriel"
+  },
+  {
+    "id": "559281177557@s.whatsapp.net",
+    "name": "JOSE SARAIVA"
+  },
+  {
+    "id": "559291071371@s.whatsapp.net",
+    "name": "Janderson PG "
+  },
+  {
+    "id": "559281104683@s.whatsapp.net",
+    "name": "Viado Que Paga Bem"
+  },
+  {
+    "id": "559291114596@s.whatsapp.net",
+    "name": "Kotnet"
+  },
+  {
+    "id": "559288534986@s.whatsapp.net",
+    "name": "Ed Senior"
+  },
+  {
+    "id": "559284209722@s.whatsapp.net",
+    "name": "Cesar Lisboa Gerência"
+  },
+  {
+    "id": "559291640986@s.whatsapp.net",
+    "name": "Pai"
+  },
+  {
+    "id": "559291738176@s.whatsapp.net",
+    "name": "Vinicius Saris/ Oficina"
+  },
+  {
+    "id": "559294000987@s.whatsapp.net",
+    "name": "Jhames"
+  },
+  {
+    "id": "559291247883@s.whatsapp.net",
+    "name": "Filipe "
+  },
+  {
+    "id": "559286081909@s.whatsapp.net",
+    "name": "Sup Bertolini"
+  },
+  {
+    "id": "559295191414@s.whatsapp.net",
+    "name": "Crisley"
+  },
+  {
+    "id": "559281387628@s.whatsapp.net",
+    "name": "Marco William/avalanche"
+  },
+  {
+    "id": "559292987027@s.whatsapp.net",
+    "name": "José Fiel"
+  },
+  {
+    "id": "559281158185@s.whatsapp.net",
+    "name": "Antonio Costa Dentista"
+  },
+  {
+    "id": "559284689163@s.whatsapp.net",
+    "name": "Pecanha"
+  },
+  {
+    "id": "559281894826@s.whatsapp.net",
+    "name": "Amiga Do Iago Da Daikin"
+  },
+  {
+    "id": "5519992910721@s.whatsapp.net",
+    "name": "Marlinho"
+  },
+  {
+    "id": "559294750022@s.whatsapp.net",
+    "name": "Adriel/dota Neves"
+  },
+  {
+    "id": "559291693695@s.whatsapp.net",
+    "name": "Ivaneide"
+  },
+  {
+    "id": "559292904032@s.whatsapp.net",
+    "name": "Toma"
+  },
+  {
+    "id": "559285877432@s.whatsapp.net",
+    "name": "Cabeca Mecanico"
+  },
+  {
+    "id": "559294688920@s.whatsapp.net",
+    "name": "Daniel Striker"
+  },
+  {
+    "id": "559299016636@s.whatsapp.net",
+    "name": "Pablito Esteves"
+  },
+  {
+    "id": "559294103054@s.whatsapp.net",
+    "name": "Joana TPP"
+  },
+  {
+    "id": "558598148392@s.whatsapp.net",
+    "name": "Raised"
+  },
+  {
+    "id": "559291821330@s.whatsapp.net",
+    "name": "Crisleide"
+  },
+  {
+    "id": "559291127299@s.whatsapp.net",
+    "name": "Tia Guaracy "
+  },
+  {
+    "id": "559284784381@s.whatsapp.net",
+    "name": "Agnaldo Dias"
+  }
+]
